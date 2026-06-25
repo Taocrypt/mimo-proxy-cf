@@ -1,0 +1,13 @@
+# MiMo Proxy - Cloudflare Workers 开发环境变量
+#
+# MIMO_PROXY_KEY  必填。客户端鉴权，用啥都行，部署时建议随机生成。
+# MIMO_CLIENT_SEED 推荐。设备指纹种子，一旦部署就别再改（否则 JWT 会变）。
+#                  不设则用 PROXY_KEY 的 hash 替代。
+# MIMO_CLIENT_ID  (可选) 显式 client ID，设置后将跳过 CLIENT_SEED。
+# MIMO_MODEL      (可选) 默认 mimo-auto
+# MIMO_SOURCE     (可选) 默认 mimocode-cli-free
+
+MIMO_PROXY_KEY=sk-mimo-local-dev
+MIMO_CLIENT_SEED=replace-with-a-stable-random-seed
+
+# MIMO_CLIENT_ID=可选显式填充

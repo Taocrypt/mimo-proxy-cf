@@ -1,0 +1,8 @@
+name = "mimo-proxy"
+main = "worker.mjs"
+compatibility_date = "2024-11-01"
+workers_dev = true
+
+[vars]
+MIMO_MODEL = "mimo-auto"
+MIMO_SOURCE = "mimocode-cli-free"
